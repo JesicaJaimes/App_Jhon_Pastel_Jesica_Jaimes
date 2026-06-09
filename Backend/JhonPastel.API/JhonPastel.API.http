@@ -1,0 +1,20 @@
+### Crear Solicitud
+POST http://localhost:5152/api/solicitudes
+Content-Type: application/json
+
+{
+  "nombreColaborador": "Alejo",
+  "cedula": "123456789",
+  "cargo": "Desarrollador",
+  "tipoSolicitud": "Permiso",
+  "fechaInicio": "2026-06-08T00:00:00",
+  "fechaFin": "2026-06-08T00:00:00",
+  "liderArea": "Carlos Ramirez",
+  "motivoSolicitud": "Cita médica"
+}
+
+###
+
+### Consultar Solicitudes
+GET http://localhost:5152/api/solicitudes
+Accept: application/json

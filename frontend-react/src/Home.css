@@ -1,0 +1,42 @@
+.home-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f3f4f6;
+}
+
+.home-card {
+  background: white;
+  padding: 40px;
+  width: 400px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,.15);
+}
+
+.btn-home {
+  width: 100%;
+  padding: 15px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 6px;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+}
+
+.btn-home-green {
+  background: #16a34a;
+}
+
+.logo-empanada {
+  font-size: 70px;
+  margin-bottom: 10px;
+}
+
+.version{
+   margin-top: 25px;
+   color: #888;
+   font-size: 14px;
+}
